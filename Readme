@@ -1,0 +1,30 @@
+# File Integrity Checker
+
+A **Python-based File Integrity Checker** that monitors directories for file changes, additions, or deletions.  
+It uses **recursive directory scanning**, **SHA-256 hashing**, and logs alerts with **timestamps**.  
+---
+
+## Features
+
+- 🔹 Recursive scanning of directories and subdirectories  
+- 🔹 SHA-256 hashing to detect file modifications  
+- 🔹 Ignores temporary files, editor backups, and hidden folders (`*.tmp`, `*.swp`, `__pycache__`, `.git`)  
+- 🔹 Logs alerts with timestamps to `integrity_alerts.log`  
+- 🔹 Periodic automated monitoring with live countdown  
+- 🔹 Automatically creates a baseline file (`baseline.json`) on first run  
+
+---
+
+## Usage
+
+1. **Clone the repository**:
+
+```bash
+git clone https://github.com/Rayen-mizouri/File-Integrity_checker.git
+cd File-Integrity_checker
+
+
+
+
+
+                                                                                                              By: 乇ﾚムんの丂ｲ
